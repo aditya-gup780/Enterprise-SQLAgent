@@ -1,0 +1,14 @@
+# Ignore the virtual environment (Heavy libraries)
+venv/
+env/
+.venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore Environment Variables (Your API Keys)
+.env
+
+# Ignore VS Code settings
+.vscode/
